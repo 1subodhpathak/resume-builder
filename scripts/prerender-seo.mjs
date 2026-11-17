@@ -822,6 +822,147 @@ const buildTemplatesPageBody = () => `
 // ==========================================
 // 2. COLLECTION INDEX PAGES
 // ==========================================
+const getCollectionEditorialContent = (collectionPath) => {
+  if (collectionPath === '/student-resume-examples') {
+    return `
+    <div class="cs-card" style="margin-top: 48px;">
+      <div class="cs-card-header">
+        <div class="cs-card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </div>
+        <h2 class="cs-card-title">How Students and Freshers Can Build an ATS-Optimized Resume</h2>
+      </div>
+      <p class="cs-card-desc">When you have limited full-time work experience, applicant tracking systems and campus recruiters look for structured signals of your technical and professional potential:</p>
+      <ul class="cs-bullet-list">
+        <li class="cs-bullet-item">
+          <span class="cs-bullet-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span><strong>Highlight Coursework & Academic Capstones:</strong> Treat major group projects, academic research, and lab work as real project experience with measurable deliverables.</span>
+        </li>
+        <li class="cs-bullet-item">
+          <span class="cs-bullet-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span><strong>Quantify Internship & Volunteer Roles:</strong> Even 2-month summer internships or campus club leadership roles stand out when you describe your specific contribution and tools used.</span>
+        </li>
+        <li class="cs-bullet-item">
+          <span class="cs-bullet-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span><strong>Single-Column Clean Hierarchy:</strong> Avoid graphics, skill bars, and multi-column tables that scramble ATS text parsers used by hiring teams.</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="cs-card" style="margin-top: 24px;">
+      <div class="cs-card-header">
+        <div class="cs-card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+        </div>
+        <h2 class="cs-card-title">Frequently Asked Questions for Student Resumes</h2>
+      </div>
+      <div class="cs-faq-box">
+        <h3 class="cs-faq-q">What should I put on a resume if I have no job experience?</h3>
+        <p class="cs-faq-a">Focus on academic projects, hackathons, lab certifications, relevant college coursework, technical proficiencies, and extracurricular leadership roles that demonstrate your initiative.</p>
+      </div>
+      <div class="cs-faq-box">
+        <h3 class="cs-faq-q">How long should a fresher resume be?</h3>
+        <p class="cs-faq-a">Always stick to a strict one-page format. Recruiters spend an average of 6 to 8 seconds scanning entry-level applications, so conciseness and clear headings are critical.</p>
+      </div>
+      <div class="cs-faq-box">
+        <h3 class="cs-faq-q">Are CareerSense student templates ATS-friendly?</h3>
+        <p class="cs-faq-a">Yes. Every student and fresher layout uses standard section headers, selectable text, and machine-readable structures verified across modern applicant tracking systems.</p>
+      </div>
+    </div>`;
+  }
+
+  if (collectionPath === '/resume-examples') {
+    return `
+    <div class="cs-card" style="margin-top: 48px;">
+      <div class="cs-card-header">
+        <div class="cs-card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        </div>
+        <h2 class="cs-card-title">How to Tailor Your Resume by Job Role</h2>
+      </div>
+      <p class="cs-card-desc">Generic resumes rarely pass recruiter screenings. Follow these proven principles to tailor your application to your specific profession:</p>
+      <ul class="cs-bullet-list">
+        <li class="cs-bullet-item">
+          <span class="cs-bullet-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span><strong>Align Industry-Specific Keywords:</strong> Ensure your skills section and bullet points reflect the exact terminology used in the target job description (e.g. cloud tools for engineers, P&L for managers).</span>
+        </li>
+        <li class="cs-bullet-item">
+          <span class="cs-bullet-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span><strong>Use the Action-Context-Result Formula:</strong> Start every bullet with a strong action verb, provide business context, and end with a quantified metric or business impact.</span>
+        </li>
+        <li class="cs-bullet-item">
+          <span class="cs-bullet-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span><strong>Prioritize Recent & Relevant Experience:</strong> Allocate the most space to your last 3–5 years of work that directly matches the role you are applying for.</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="cs-card" style="margin-top: 24px;">
+      <div class="cs-card-header">
+        <div class="cs-card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+        </div>
+        <h2 class="cs-card-title">Frequently Asked Questions About Professional Resume Examples</h2>
+      </div>
+      <div class="cs-faq-box">
+        <h3 class="cs-faq-q">Can I edit these resume examples directly in CareerSense?</h3>
+        <p class="cs-faq-a">Yes. Every example role includes pre-loaded skill recommendations and structure that you can import directly into the AI editor with a single click.</p>
+      </div>
+      <div class="cs-faq-box">
+        <h3 class="cs-faq-q">How many bullet points should each job role have?</h3>
+        <p class="cs-faq-a">Aim for 3 to 5 targeted, high-impact bullet points for your current or most recent role, and 2 to 3 concise bullets for older positions.</p>
+      </div>
+      <div class="cs-faq-box">
+        <h3 class="cs-faq-q">Should I use PDF or Word format for submitting applications?</h3>
+        <p class="cs-faq-a">Exporting as an ATS-tested vector PDF preserves your exact typography, margins, and formatting across all recruiter operating systems without distortion.</p>
+      </div>
+    </div>`;
+  }
+
+  // /resume-templates default
+  return `
+    <div class="cs-card" style="margin-top: 48px;">
+      <div class="cs-card-header">
+        <div class="cs-card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <h2 class="cs-card-title">Choosing the Right Resume Template Format</h2>
+      </div>
+      <p class="cs-card-desc">Selecting the appropriate layout depends on your career stage, industry expectations, and the volume of experience you need to present:</p>
+      <ul class="cs-bullet-list">
+        <li class="cs-bullet-item">
+          <span class="cs-bullet-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span><strong>One-Page & Minimal Formats:</strong> Ideal for students, freshers, and professionals with under 5 years of experience who need concise, high-density layouts.</span>
+        </li>
+        <li class="cs-bullet-item">
+          <span class="cs-bullet-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span><strong>Modern & Clean Formats:</strong> Best suited for tech, product, marketing, and design roles where a polished contemporary aesthetic complements technical credentials.</span>
+        </li>
+        <li class="cs-bullet-item">
+          <span class="cs-bullet-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span><strong>Academic & Executive Formats:</strong> Optimized for comprehensive CVs, medical, legal, research, and leadership careers requiring multi-page publications and tenure details.</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="cs-card" style="margin-top: 24px;">
+      <div class="cs-card-header">
+        <div class="cs-card-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+        </div>
+        <h2 class="cs-card-title">Frequently Asked Questions About Resume Templates</h2>
+      </div>
+      <div class="cs-faq-box">
+        <h3 class="cs-faq-q">Can I switch templates without losing my entered information?</h3>
+        <p class="cs-faq-a">Yes. In CareerSense, your content and design are decoupled. You can switch between any of our templates in real-time and your data adapts instantly.</p>
+      </div>
+      <div class="cs-faq-box">
+        <h3 class="cs-faq-q">Are these templates compatible with ATS scanners?</h3>
+        <p class="cs-faq-a">All CareerSense templates follow strict ATS compliance rules: semantic hierarchy, standard section titles, and zero embedded graphics or columns that cause parsing errors.</p>
+      </div>
+    </div>`;
+};
+
 const buildCollectionPageBody = (collection) => `
   <section class="cs-page-hero">
     <div class="cs-page-hero-inner">
@@ -853,7 +994,7 @@ const buildCollectionPageBody = (collection) => `
       ${collection.examples.map((item) => `
         <a href="${item.path}" class="cs-grid-card">
           <div class="cs-grid-card-title">${escapeHtml(item.role)}</div>
-          <div class="cs-grid-card-desc">ATS-friendly resume sample, important keywords, skills, and editable template for ${escapeHtml(item.role.toLowerCase())} roles.</div>
+          <div class="cs-grid-card-desc">${escapeHtml(item.description || `ATS-friendly resume sample, important keywords, skills, and editable template for ${item.role.toLowerCase()} roles.`)}</div>
           <div class="cs-skill-cloud" style="margin-bottom: 16px;">
             ${(item.skills || []).slice(0, 3).map((s) => `<span class="cs-skill-pill" style="font-size: 11px; padding: 4px 10px;">${escapeHtml(s)}</span>`).join('')}
           </div>
@@ -864,6 +1005,8 @@ const buildCollectionPageBody = (collection) => `
         </a>
       `).join('')}
     </div>
+
+    ${getCollectionEditorialContent(collection.path)}
   </main>`;
 
 // ==========================================
@@ -1092,16 +1235,24 @@ const buildExamplePageBody = (example, collectionPath, collectionName) => {
           </div>
           <p class="cs-card-desc">Targeted sample roles and impact statements you can adapt for your background:</p>
           <ul class="cs-bullet-list">
-            ${example.experienceRoles.map((role) => `
+            ${example.experienceRoles.map((role, idx) => {
+              const bullets = [
+                `Directed core initiatives, improved operational efficiency, and applied industry-standard tools for ${example.role.toLowerCase()} workflows.`,
+                `Led execution of key deliverables, monitored milestones, and collaborated across functional teams to achieve targeted outcomes.`,
+                `Streamlined documentation, analyzed project metrics, and drove continuous quality improvements following modern best practices.`,
+                `Contributed to project planning, resolved functional bottlenecks, and implemented structured methodologies aligned with industry requirements.`
+              ];
+              const bulletText = bullets[idx % bullets.length];
+              return `
               <li class="cs-bullet-item">
                 <span class="cs-bullet-check">
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
                 </span>
                 <div>
-                  <strong>${escapeHtml(role)}:</strong> Led projects, drove quantitative improvements, and collaborated cross-functionally using modern industry practices.
+                  <strong>${escapeHtml(role)}:</strong> ${bulletText}
                 </div>
-              </li>
-            `).join('')}
+              </li>`;
+            }).join('')}
           </ul>
         </div>
 
