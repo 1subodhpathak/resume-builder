@@ -852,7 +852,7 @@ const getCollectionEditorialContent = (collectionPath) => {
     <div class="cs-card" style="margin-top: 24px;">
       <div class="cs-card-header">
         <div class="cs-card-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
         </div>
         <h2 class="cs-card-title">Frequently Asked Questions for Student Resumes</h2>
       </div>
@@ -900,7 +900,7 @@ const getCollectionEditorialContent = (collectionPath) => {
     <div class="cs-card" style="margin-top: 24px;">
       <div class="cs-card-header">
         <div class="cs-card-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
         </div>
         <h2 class="cs-card-title">Frequently Asked Questions About Professional Resume Examples</h2>
       </div>
@@ -948,7 +948,7 @@ const getCollectionEditorialContent = (collectionPath) => {
     <div class="cs-card" style="margin-top: 24px;">
       <div class="cs-card-header">
         <div class="cs-card-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
         </div>
         <h2 class="cs-card-title">Frequently Asked Questions About Resume Templates</h2>
       </div>
@@ -1259,7 +1259,7 @@ const buildExamplePageBody = (example, collectionPath, collectionName) => {
         <div class="cs-card">
           <div class="cs-card-header">
             <div class="cs-card-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
             </div>
             <h2 class="cs-card-title">Frequently Asked Questions</h2>
           </div>
