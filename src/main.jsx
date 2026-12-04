@@ -8,6 +8,7 @@ import { HelmetProvider } from 'react-helmet-async'
 import { ThemeProvider } from './theme/ThemeProvider.jsx'
 import CSLogo from './assets/cs_logo.png'
 import { initializeSeoAnalytics } from './utils/seoAnalytics.js'
+import PageVisitTracker from './components/common/PageVisitTracker.jsx'
 
 const PUBLISHABLE_KEY = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY
 
@@ -58,6 +59,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
         }}
       >
         <BrowserRouter>
+          <PageVisitTracker site="resumebuilder" />
           <HelmetProvider>
             <ThemeProvider>
               <App />

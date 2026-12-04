@@ -12,6 +12,7 @@ import { useAuth, useUser, useClerk, SignedIn, SignedOut, RedirectToSignIn } fro
 
 // --- LANDING COMPONENTS (The Dark UI) ---
 import ResumeBuilderLanding from './components/landing/pages/ResumeBuilderLanding';
+import QuickResumeLandingPage from './components/landing/pages/QuickResumeLandingPage';
 import ResumeExamplesIndexPage from './components/landing/pages/ResumeExamplesIndexPage';
 import ResumeExamplePage from './components/landing/pages/ResumeExamplePage';
 import NotFoundPage from './components/landing/pages/NotFoundPage';
@@ -55,6 +56,7 @@ import { trackSeoConversion, trackSeoPageView } from './utils/seoAnalytics';
 const PATH_TO_VIEW_MAP = {
   '/': 'landing',
   '/landing': 'landing',
+  '/quick-resume': 'quick-resume',
   '/dashboard': 'repository',
   '/repository': 'repository',
   '/select': 'selection',
@@ -74,6 +76,7 @@ const PATH_TO_VIEW_MAP = {
 
 const VIEW_TO_PATH_MAP = {
   landing: '/',
+  'quick-resume': '/quick-resume',
   repository: '/dashboard',
   selection: '/select',
   upload: '/upload',
@@ -611,6 +614,9 @@ const App = () => {
         <WelcomeTokensModal />
       </React.Suspense>
       <React.Suspense fallback={<PageLoadingFallback />}>
+        {/* VIEW: QUICK RESUME AD LANDING */}
+          {currentView === 'quick-resume' && <QuickResumeLandingPage />}
+
         {/* VIEW: LANDING */}
           {currentView === 'landing' && (
             <ResumeBuilderLanding

@@ -1433,6 +1433,35 @@ pages.push({
   },
 });
 
+const quickResumeDescription = 'See your job-ready resume in 30 seconds with no login required. Choose your role, enter 5 quick details, and preview ATS-friendly resume templates instantly.';
+pages.push({
+  path: '/quick-resume',
+  title: 'Free Instant Resume Preview (No Login Required) | CareerSense',
+  description: quickResumeDescription,
+  body: `
+    ${getSharedNavbarHtml('/quick-resume')}
+    <main class="cs-content-container" style="padding-top: 48px; padding-bottom: 64px;">
+      <div class="cs-pill-badge">Free Instant Resume Preview • No Login Needed</div>
+      <h1 style="font-size: 36px; font-weight: 900; color: #071426; margin: 14px 0 12px 0;">See Your Job-Ready Resume in 30 Seconds</h1>
+      <p style="font-size: 16px; color: #475569; max-width: 680px; margin-bottom: 28px;">
+        Pick your target job role, enter your quick details, and click Generate Resume to preview how your resume looks on our ATS-friendly professional templates.
+      </p>
+      <div class="cs-card" style="padding: 28px;">
+        <p style="font-size: 14px; color: #334155; margin: 0;">Loading interactive quick resume preview...</p>
+      </div>
+    </main>
+    ${getSharedFooterHtml()}
+  `,
+  schema: {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'CareerSense Quick Resume Preview',
+    description: quickResumeDescription,
+    url: `${siteUrl}/quick-resume`,
+    applicationCategory: 'BusinessApplication',
+  },
+});
+
 for (const guide of RESUME_GUIDES) {
   pages.push({
     path: guide.path,
@@ -2353,6 +2382,7 @@ await writeFile(
 // 6. PRIORITY URLS
 const priorityPaths = [
   '/',
+  '/quick-resume',
   '/templates',
   '/resume-examples',
   '/student-resume-examples',
