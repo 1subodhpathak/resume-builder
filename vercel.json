@@ -1,5 +1,6 @@
 {
   "routes": [
+    { "src": "^/(.+)/$", "status": 308, "headers": { "Location": "/$1" } },
     { "handle": "filesystem" },
     { "src": "/(dashboard|select|upload|upload-options|tailor|target|jd-upload|review|builder|editor)(.*)", "dest": "/app.html" },
     { "src": "/(.*)", "dest": "/index.html" }

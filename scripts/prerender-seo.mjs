@@ -690,6 +690,9 @@ const getSharedFooterHtml = () => `
             <li><a href="/upload">Exact Import</a></li>
             <li><a href="/#how-it-works">How it works</a></li>
             <li><a href="https://ats.careersenseai.com/">ATS Score Checker</a></li>
+            <li><a href="https://coverletter.careersenseai.com/">AI Cover Letter Builder</a></li>
+            <li><a href="https://certifi.careersenseai.com/">Skill Certification</a></li>
+            <li><a href="https://careersenseai.com/">CareerSense Platform</a></li>
           </ul>
         </div>
 
