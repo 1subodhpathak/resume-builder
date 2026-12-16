@@ -153,13 +153,25 @@ const getSharedCss = () => `
     overflow: hidden;
     background: linear-gradient(115deg, #FBF9F5 0%, #F7F9FC 46%, #E5EEF9 100%);
     border-bottom: 1px solid #D7E1EC;
-    padding: 44px 24px 52px 24px;
+    padding: 40px 32px 80px 32px;
   }
   .cs-page-hero-inner {
     max-width: 1400px;
     margin: 0 auto;
     position: relative;
     z-index: 2;
+  }
+  .cs-hero-split {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 48px;
+    align-items: center;
+  }
+  @media (min-width: 1024px) {
+    .cs-hero-split {
+      grid-template-columns: 0.93fr 1.07fr;
+      gap: 64px;
+    }
   }
   .cs-pill-badge {
     display: inline-flex;
@@ -178,13 +190,13 @@ const getSharedCss = () => `
     box-shadow: 0 4px 14px rgba(167, 117, 28, 0.08);
   }
   .cs-page-h1 {
-    font-size: clamp(30px, 3.8vw, 48px);
+    font-size: clamp(36px, 4.1vw, 59.2px);
     font-weight: 800;
-    line-height: 1.08;
-    letter-spacing: -0.04em;
+    line-height: 1.04;
+    letter-spacing: -0.045em;
     color: #0C2C53;
-    margin: 0 0 16px 0;
-    max-width: 820px;
+    margin: 0 0 24px 0;
+    max-width: 680px;
   }
   .cs-h1-gold {
     background: linear-gradient(110deg, #DFB95C 0%, #B8862C 58%, #966A20 100%);
@@ -192,48 +204,48 @@ const getSharedCss = () => `
     -webkit-text-fill-color: transparent;
   }
   .cs-page-intro {
-    font-size: 16px;
+    font-size: 17px;
     font-weight: 500;
-    line-height: 1.75;
+    line-height: 1.85;
     color: #516987;
-    max-width: 720px;
-    margin: 0 0 26px 0;
+    max-width: 590px;
+    margin: 0 0 32px 0;
   }
   .cs-hero-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
     align-items: center;
-    margin-bottom: 28px;
+    margin-bottom: 40px;
   }
   .cs-btn-primary {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
-    min-height: 50px;
-    padding: 12px 28px;
-    border-radius: 14px;
+    gap: 12px;
+    min-height: 56px;
+    padding: 0 28px;
+    border-radius: 16px;
     border: 1px solid #244C78;
     background: linear-gradient(180deg, #315E90 0%, #153B68 47%, #061B35 100%);
     color: #FFFFFF;
     font-size: 14px;
     font-weight: 800;
-    box-shadow: 0 12px 26px rgba(9, 39, 77, 0.20);
+    box-shadow: 0 14px 28px rgba(9, 39, 77, 0.23);
     transition: all 0.2s;
   }
   .cs-btn-secondary {
     display: inline-flex;
     align-items: center;
-    gap: 10px;
-    min-height: 50px;
-    padding: 12px 26px;
-    border-radius: 14px;
+    gap: 12px;
+    min-height: 56px;
+    padding: 0 28px;
+    border-radius: 16px;
     border: 1px solid #D6AA4C;
     background: #FFFDF8;
     color: #12365E;
     font-size: 14px;
-    font-weight: 700;
-    box-shadow: 0 6px 18px rgba(196, 148, 57, 0.12);
+    font-weight: 800;
+    box-shadow: 0 8px 24px rgba(196, 148, 57, 0.12);
     transition: all 0.2s;
   }
   .cs-benefit-row {
@@ -699,11 +711,6 @@ const getSharedFooterHtml = () => `
         <div class="cs-footer-col">
           <h3 class="cs-footer-heading">Resources</h3>
           <ul class="cs-footer-links">
-            <li><a href="/resume-examples">Resume examples</a></li>
-            <li><a href="/resume-examples">Examples by job</a></li>
-            <li><a href="/student-resume-examples">Student &amp; fresher resumes</a></li>
-            <li><a href="/resume-templates">Resume template library</a></li>
-            <li><a href="/resume-guides">Resume writing guides</a></li>
             <li><a href="/#faqs">Help and FAQ</a></li>
           </ul>
         </div>
@@ -1059,13 +1066,6 @@ const buildGuidesIndexBody = () => `
 const buildGuidePageBody = (guide) => `
   <section class="cs-page-hero">
     <div class="cs-page-hero-inner">
-      <nav class="cs-breadcrumbs">
-        <a href="/">Home</a>
-        <span class="cs-breadcrumbs-sep">/</span>
-        <a href="/resume-guides">Resume Guides</a>
-        <span class="cs-breadcrumbs-sep">/</span>
-        <span class="cs-breadcrumbs-curr">${escapeHtml(guide.title)}</span>
-      </nav>
       <div class="cs-pill-badge">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="10"/></svg>
         5 Min Read • ATS Best Practice
@@ -1158,57 +1158,59 @@ const buildExamplePageBody = (example, collectionPath, collectionName) => {
   return `
   <section class="cs-page-hero">
     <div class="cs-page-hero-inner">
-      <nav class="cs-breadcrumbs">
-        <a href="/">Home</a>
-        <span class="cs-breadcrumbs-sep">/</span>
-        <a href="${collectionPath}">${collectionName}</a>
-        <span class="cs-breadcrumbs-sep">/</span>
-        <span class="cs-breadcrumbs-curr">${escapeHtml(example.role)}</span>
-      </nav>
-      <div class="cs-pill-badge">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
-        ${descriptor}
-      </div>
-      <h1 class="cs-page-h1">${escapeHtml(example.role)} <span class="cs-h1-gold">${headlineAccent}</span></h1>
-      <p class="cs-page-intro">${escapeHtml(example.description)}</p>
-      <div class="cs-hero-actions">
-        <a href="/select" class="cs-btn-primary">
-          <span>Use This Template Now</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-        <a href="/upload" class="cs-btn-secondary">
-          <span>Upload &amp; Tailor My Resume</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242M12 12v9M16 16l-4-4-4 4"/></svg>
-        </a>
-      </div>
-      <div class="cs-benefit-row">
-        <div class="cs-benefit-card">
-          <div class="cs-benefit-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <div class="cs-hero-split">
+        <div>
+          <div class="cs-pill-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+            ${descriptor}
           </div>
-          <div>
-            <div class="cs-benefit-title">ATS-READABLE</div>
-            <div class="cs-benefit-desc">Passes recruiter filters</div>
+          <h1 class="cs-page-h1">${escapeHtml(example.role)}<span class="cs-h1-gold" style="display:block;margin-top:4px;">${headlineAccent}</span></h1>
+          <p class="cs-page-intro">${escapeHtml(example.description)}</p>
+          <div class="cs-hero-actions">
+            <a href="/select" class="cs-btn-primary">
+              <span>Use this template</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="/select" class="cs-btn-secondary">
+              <span>Choose how to start</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7M7 7h10v10"/></svg>
+            </a>
           </div>
+          <div class="cs-benefit-row">
+            <div class="cs-benefit-card">
+              <div class="cs-benefit-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <div class="cs-benefit-title">ATS-READABLE</div>
+                <div class="cs-benefit-desc">Clean structure</div>
+              </div>
+            </div>
+            <div class="cs-benefit-card">
+              <div class="cs-benefit-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" x2="14" y1="3" y2="10"/><line x1="3" x2="10" y1="21" y2="14"/></svg>
+              </div>
+              <div>
+                <div class="cs-benefit-title">TRUE A4 FORMAT</div>
+                <div class="cs-benefit-desc">Print-ready</div>
+              </div>
+            </div>
+            <div class="cs-benefit-card">
+              <div class="cs-benefit-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              </div>
+              <div>
+                <div class="cs-benefit-title">FULLY EDITABLE</div>
+                <div class="cs-benefit-desc">Make it yours</div>
+              </div>
+            </div>
+          </div>
+          <a href="https://careersenseai.com${collectionPath}" style="display:inline-flex;align-items:center;gap:8px;margin-top:32px;font-size:12px;font-weight:700;color:#617A97;">
+            &larr; Browse all ${escapeHtml(collectionName.toLowerCase())}
+          </a>
         </div>
-        <div class="cs-benefit-card">
-          <div class="cs-benefit-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" x2="14" y1="3" y2="10"/><line x1="3" x2="10" y1="21" y2="14"/></svg>
-          </div>
-          <div>
-            <div class="cs-benefit-title">TRUE A4 FORMAT</div>
-            <div class="cs-benefit-desc">Clean print-ready layout</div>
-          </div>
-        </div>
-        <div class="cs-benefit-card">
-          <div class="cs-benefit-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-          </div>
-          <div>
-            <div class="cs-benefit-title">FULLY EDITABLE</div>
-            <div class="cs-benefit-desc">AI-assisted customization</div>
-          </div>
-        </div>
+
+        <div aria-hidden="true" style="min-height:540px;"></div>
       </div>
     </div>
   </section>
@@ -1344,71 +1346,9 @@ const renderPage = ({ path, title, description, body, schema }) => {
 // ==========================================
 // BUILD PAGE INVENTORY
 // ==========================================
-const collections = [
-  {
-    path: '/resume-examples',
-    title: 'Professional Resume Examples by Job',
-    description: 'Explore professional resume examples by job, with relevant skills, achievement ideas, ATS guidance, and editable CareerSense templates.',
-    examples: RESUME_EXAMPLE_ROLES,
-  },
-  {
-    path: '/student-resume-examples',
-    title: 'Student and Fresher Resume Examples',
-    description: 'Explore editable resume samples for college students, freshers, interns, final-year candidates, and students from leading Indian institutes.',
-    examples: STUDENT_RESUME_EXAMPLES,
-  },
-  {
-    path: '/resume-templates',
-    title: 'Resume Templates for Every Application',
-    description: 'Choose an editable ATS-friendly, one-page, modern, professional, or academic resume template and customize it in CareerSense.',
-    examples: RESUME_TEMPLATE_EXAMPLES,
-  },
-];
-
-const pages = collections.map((collection) => ({
-  path: collection.path,
-  title: `${collection.title} | CareerSense`,
-  description: collection.description,
-  body: buildCollectionPageBody(collection),
-  schema: {
-    '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    name: collection.title,
-    url: `${siteUrl}${collection.path}`,
-    mainEntity: {
-      '@type': 'ItemList',
-      itemListElement: collection.examples.map((item, index) => ({
-        '@type': 'ListItem',
-        position: index + 1,
-        name: `${item.role} Resume Example`,
-        url: `${siteUrl}${item.path}`,
-      })),
-    },
-  },
-}));
-
-const guideIndexDescription = 'Practical resume writing guides for structure, ATS keywords, skills, projects, fresher objectives, job tailoring, resume length, and applications in India.';
-pages.push({
-  path: '/resume-guides',
-  title: 'Resume Writing Guides | CareerSense',
-  description: guideIndexDescription,
-  body: buildGuidesIndexBody(),
-  schema: {
-    '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    name: 'Resume Writing Guides',
-    url: `${siteUrl}/resume-guides`,
-    mainEntity: {
-      '@type': 'ItemList',
-      itemListElement: RESUME_GUIDES.map((guide, index) => ({
-        '@type': 'ListItem',
-        position: index + 1,
-        name: guide.title,
-        url: `${siteUrl}${guide.path}`,
-      })),
-    },
-  },
-});
+// Note: /resume-examples, /student-resume-examples, /resume-templates, and /resume-guides
+// are hosted on https://careersenseai.com and 308-redirected in vercel.json.
+const pages = [];
 
 const templatesPageDescription = 'Browse 100+ professional, modern, and ATS-friendly resume templates. Pick a design and start building your resume with AI.';
 pages.push({
@@ -1486,7 +1426,7 @@ for (const guide of RESUME_GUIDES) {
           '@type': 'BreadcrumbList',
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
-            { '@type': 'ListItem', position: 2, name: 'Resume Guides', item: `${siteUrl}/resume-guides` },
+            { '@type': 'ListItem', position: 2, name: 'Resume Guides', item: 'https://careersenseai.com/resume-guides' },
             { '@type': 'ListItem', position: 3, name: guide.title, item: `${siteUrl}${guide.path}` },
           ],
         },
@@ -1514,7 +1454,7 @@ for (const example of ALL_RESUME_SEO_EXAMPLES) {
           '@type': 'BreadcrumbList',
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
-            { '@type': 'ListItem', position: 2, name: collectionName, item: `${siteUrl}${collectionPath}` },
+            { '@type': 'ListItem', position: 2, name: collectionName, item: `https://careersenseai.com${collectionPath}` },
             { '@type': 'ListItem', position: 3, name: `${example.role} Resume`, item: `${siteUrl}${path}` },
           ],
         },
@@ -2387,10 +2327,6 @@ const priorityPaths = [
   '/',
   '/quick-resume',
   '/templates',
-  '/resume-examples',
-  '/student-resume-examples',
-  '/resume-templates',
-  '/resume-guides',
   '/student-resume-examples/iit-resume',
   '/student-resume-examples/iim-resume',
   '/student-resume-examples/fresher-resume',

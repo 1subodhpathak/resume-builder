@@ -475,7 +475,7 @@ export const ResumeGuidePage = ({ guide, onStart }) => {
             '@type': 'ListItem',
             position: 2,
             name: 'Resume Guides',
-            item: `${SITE_URL}/resume-guides`,
+            item: 'https://careersenseai.com/resume-guides',
           },
           {
             '@type': 'ListItem',
@@ -505,18 +505,12 @@ export const ResumeGuidePage = ({ guide, onStart }) => {
 
           <div className="relative mx-auto max-w-[1290px] px-5 pb-14 pt-10 sm:px-8 sm:pb-20 lg:pb-20 lg:pt-14">
             <a
-              href="/resume-guides"
+              href="https://careersenseai.com/resume-guides"
               className="group inline-flex min-h-10 items-center gap-2 rounded-lg border border-[#D7C28C] bg-white/90 px-4 py-2 text-xs font-extrabold text-[#194268] shadow-[0_5px_14px_rgba(8,34,64,0.06)] transition hover:border-[#BC9347] hover:bg-[#FFF8E9] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C59D4D]"
             >
               <ArrowLeft size={15} className="transition group-hover:-translate-x-0.5" />
               Back to Resume Guides
             </a>
-
-            <nav aria-label="Breadcrumb" className="mt-7 flex flex-wrap items-center gap-2 text-[11px] font-bold text-[#738499]">
-              <a href="/resume-guides" className="hover:text-[#A47A2C]">Resume guides</a>
-              <span aria-hidden="true">/</span>
-              <span className="text-[#46627D]">Career advice</span>
-            </nav>
 
             <div className="mt-7 grid items-center gap-10 lg:grid-cols-[minmax(0,1.12fr)_minmax(310px,0.64fr)] lg:gap-14">
               <div className="max-w-[780px]">

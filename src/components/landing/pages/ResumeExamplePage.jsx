@@ -109,7 +109,7 @@ const ResumeExamplePage = ({ example, onStart, onUseTemplate }) => {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
-          { '@type': 'ListItem', position: 2, name: collectionName, item: `${siteUrl}${collectionPath}` },
+          { '@type': 'ListItem', position: 2, name: collectionName, item: `https://careersenseai.com${collectionPath}` },
           { '@type': 'ListItem', position: 3, name: `${example.role} Resume`, item: `${siteUrl}${canonical}` },
         ],
       },
@@ -148,14 +148,6 @@ const ResumeExamplePage = ({ example, onStart, onUseTemplate }) => {
         <div aria-hidden="true" className="pointer-events-none absolute -bottom-[400px] left-[8%] h-[590px] w-[920px] rotate-[-15deg] rounded-[50%] border border-[#466C97]/10" />
 
         <div className="relative mx-auto max-w-[1400px] px-5 pb-14 pt-7 sm:px-8 lg:px-10 lg:pb-20 lg:pt-10">
-          <nav aria-label="Breadcrumb" className="mb-9 flex flex-wrap items-center gap-2 text-xs font-semibold text-[#7387A0]">
-            <a href="/" className="hover:text-[#123C69]">Home</a>
-            <ChevronRight size={13} />
-            <a href={collectionPath} className="hover:text-[#123C69]">{collectionName}</a>
-            <ChevronRight size={13} />
-            <span className="text-[#173D69]">{example.role}</span>
-          </nav>
-
           <div className="grid items-center gap-12 lg:grid-cols-[0.93fr_1.07fr] xl:gap-16">
             <div className="min-w-0">
               <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#DFC998] bg-[#FFF8E9]/85 px-4 py-2 text-[10px] font-black uppercase tracking-[0.19em] text-[#A2731D] shadow-[0_4px_14px_rgba(167,117,28,0.08)]">
@@ -204,7 +196,7 @@ const ResumeExamplePage = ({ example, onStart, onUseTemplate }) => {
                 ))}
               </div>
 
-              <a href={collectionPath} className="mt-8 inline-flex items-center gap-2 text-xs font-bold text-[#617A97] transition hover:text-[#9B6B18]">
+              <a href={`https://careersenseai.com${collectionPath}`} className="mt-8 inline-flex items-center gap-2 text-xs font-bold text-[#617A97] transition hover:text-[#9B6B18]">
                 <ArrowLeft size={14} /> Browse all {collectionName.toLowerCase()}
               </a>
             </div>

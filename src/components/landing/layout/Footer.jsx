@@ -110,10 +110,6 @@ export default function LandingFooterSection({ onOpenRepository, onStart, onView
             <div className="mt-5 flex flex-col gap-3">
               <FooterLink onClick={() => goTo('anatomy')}>Resume guide</FooterLink>
               <FooterLink onClick={() => goTo('examples')}>Resume examples</FooterLink>
-              <a href="/resume-examples" className="w-fit text-[12px] font-semibold text-[#5F7288] transition-colors hover:text-[#173A62]">Examples by job</a>
-              <a href="/student-resume-examples" className="w-fit text-[12px] font-semibold text-[#5F7288] transition-colors hover:text-[#173A62]">Student and fresher resumes</a>
-              <a href="/resume-templates" className="w-fit text-[12px] font-semibold text-[#5F7288] transition-colors hover:text-[#173A62]">Resume template library</a>
-              <a href="/resume-guides" className="w-fit text-[12px] font-semibold text-[#5F7288] transition-colors hover:text-[#173A62]">Resume writing guides</a>
               <FooterLink onClick={() => goTo('testimonials')}>Success stories</FooterLink>
               <FooterLink onClick={() => goTo('faq')}>Help and FAQ</FooterLink>
             </div>

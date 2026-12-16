@@ -13,10 +13,9 @@ import { useAuth, useUser, useClerk, SignedIn, SignedOut, RedirectToSignIn } fro
 // --- LANDING COMPONENTS (The Dark UI) ---
 import ResumeBuilderLanding from './components/landing/pages/ResumeBuilderLanding';
 import QuickResumeLandingPage from './components/landing/pages/QuickResumeLandingPage';
-import ResumeExamplesIndexPage from './components/landing/pages/ResumeExamplesIndexPage';
 import ResumeExamplePage from './components/landing/pages/ResumeExamplePage';
 import NotFoundPage from './components/landing/pages/NotFoundPage';
-import { ResumeGuidePage, ResumeGuidesIndexPage } from './components/landing/pages/ResumeGuidesPage';
+import { ResumeGuidePage } from './components/landing/pages/ResumeGuidesPage';
 import SEO from './components/SEO';
 const ResumeSelection = React.lazy(() => import('./components/builder/ResumeSelection'));
 const ResumeUpload = React.lazy(() => import('./components/landing/features/ResumeUpload'));
@@ -46,9 +45,6 @@ import { scrollToLandingSection } from './components/landing/utils/scrollToLandi
 import {
   buildRoleResumeData,
   getResumeSeoExampleByPath,
-  RESUME_EXAMPLE_ROLES,
-  STUDENT_RESUME_EXAMPLES,
-  RESUME_TEMPLATE_EXAMPLES,
 } from './data/resumeExampleSeo';
 import { getResumeGuideByPath } from './data/resumeGuideSeo';
 import { trackSeoConversion, trackSeoPageView } from './utils/seoAnalytics';
@@ -525,44 +521,6 @@ const App = () => {
       navigate('/select');
     }
   };
-
-  if (normalizedPath === '/resume-examples') {
-    return (
-      <ResumeExamplesIndexPage examples={RESUME_EXAMPLE_ROLES} onStart={() => startFromSeoPage()} />
-    );
-  }
-
-  if (normalizedPath === '/student-resume-examples') {
-    return (
-      <ResumeExamplesIndexPage
-        examples={STUDENT_RESUME_EXAMPLES}
-        title="Student and Fresher Resume Examples"
-        description="Explore editable resume samples for college students, freshers, interns, final-year candidates, and students from leading Indian institutes."
-        eyebrow="Student resume library"
-        canonical="/student-resume-examples"
-        onStart={() => startFromSeoPage()}
-      />
-    );
-  }
-
-  if (normalizedPath === '/resume-templates') {
-    return (
-      <ResumeExamplesIndexPage
-        examples={RESUME_TEMPLATE_EXAMPLES}
-        title="Resume Templates for Every Application"
-        description="Choose an editable ATS-friendly, one-page, modern, professional, or academic resume template and customize it in CareerSense."
-        eyebrow="Resume template library"
-        canonical="/resume-templates"
-        onStart={() => startFromSeoPage()}
-      />
-    );
-  }
-
-  if (normalizedPath === '/resume-guides') {
-    return (
-      <ResumeGuidesIndexPage />
-    );
-  }
 
   if (resumeGuide) {
     return (

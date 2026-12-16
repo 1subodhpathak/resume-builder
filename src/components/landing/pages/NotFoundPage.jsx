@@ -14,7 +14,7 @@ const NotFoundPage = () => (
       <p className="mt-4 leading-7 text-[#60738A]">The link may be outdated or the address may be incorrect.</p>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
         <a href="/" className="rounded-xl bg-[#0B2D52] px-5 py-3 text-sm font-black text-white">Return home</a>
-        <a href="/resume-examples" className="rounded-xl border border-[#B8C7D6] bg-white px-5 py-3 text-sm font-black text-[#123B6D]">Browse resume examples</a>
+        <a href="/templates" className="rounded-xl border border-[#B8C7D6] bg-white px-5 py-3 text-sm font-black text-[#123B6D]">Browse templates</a>
       </div>
     </section>
   </main>

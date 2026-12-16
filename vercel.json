@@ -1,5 +1,9 @@
 {
   "routes": [
+    { "src": "/resume-examples", "status": 308, "headers": { "Location": "https://careersenseai.com/resume-examples" } },
+    { "src": "/student-resume-examples", "status": 308, "headers": { "Location": "https://careersenseai.com/student-resume-examples" } },
+    { "src": "/resume-templates", "status": 308, "headers": { "Location": "https://careersenseai.com/resume-templates" } },
+    { "src": "/resume-guides", "status": 308, "headers": { "Location": "https://careersenseai.com/resume-guides" } },
     { "src": "^/(.+)/$", "status": 308, "headers": { "Location": "/$1" } },
     { "handle": "filesystem" },
     { "src": "/(dashboard|select|upload|upload-options|tailor|target|jd-upload|review|builder|editor)(.*)", "dest": "/app.html" },
